@@ -1,0 +1,18 @@
+REDNOVA — compilation automatique gratuite avec GitHub Actions
+
+1. Décompressez ce ZIP sur le téléphone.
+2. Créez un dépôt GitHub public ou privé nommé REDNOVA.
+3. Dans le dépôt, utilisez Add file > Upload files.
+4. Téléversez le CONTENU du dossier REDNOVA_V1 (pas le dossier ZIP lui-même).
+   IMPORTANT : le dossier .github doit aussi être téléversé ; il contient
+   .github/workflows/android.yml.
+5. Validez avec Commit changes.
+6. Ouvrez l'onglet Actions, sélectionnez "Build REDNOVA APK",
+   puis Run workflow si le lancement manuel est proposé.
+7. Attendez que le travail soit terminé avec une coche verte.
+8. Ouvrez le travail terminé, descendez à Artifacts et téléchargez REDNOVA-APK.
+9. Décompressez l'archive téléchargée pour obtenir REDNOVA.apk.
+
+Le workflow compile une version debug installable pour les tests.
+Ce projet n'est pas encore une application prête à être distribuée publiquement.
+Ne mettez aucune clé API privée dans le dépôt ou dans l'APK.
